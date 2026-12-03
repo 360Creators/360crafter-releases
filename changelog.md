@@ -1,5 +1,178 @@
 # Changelog
 
+## 0.3.10
+
+### One download link for every version
+
+Making sure new Crafter users get the latest version immediatly upon downloading 360Crafter.
+
+## 0.3.9
+
+### Corner strokes
+
+![](https://360creators.github.io/360crafter-releases/assets/v0.3.9/image.png)
+![](https://360creators.github.io/360crafter-releases/assets/v0.3.9/image-2.png)
+
+Strokes have a new style next to Solid, Dashed and Dotted: Corners. It draws the stroke only at the four corners, like a camera viewfinder, around a text box, an icon or any skin component. Set Corner length to choose how far each corner reaches.
+
+- Color, width, position, offset and rounding work as on any other stroke.
+- Hover, Active and Visited can each have their own corner length, and presets can hold it.
+
+## 0.3.8
+
+### Delete scenes from the CMS
+
+Right-click a row in the Scenes table and choose Delete scene. Thanks to Jeremy.
+
+## 0.3.7
+
+### Presets you can read at a glance
+
+The preset chips under Style now look like the field labels. A preset that sets values of what you are editing has an orange background, and one that overrides them has a red one. The preset you are editing is solid blue, with a small Editing above its name. Click it again to go back to editing the hotspot itself.
+
+- When the preset you are editing is also used by other hotspots, a line says "Also changes 3 hotspots". Hover it to see which ones.
+- Reset hotspot values moved into the ⋮ menu.
+
+### Turn your values into a preset
+
+Open + Preset and choose New preset from this hotspot to turn the values you set on a hotspot into a preset. The hotspot is emptied and the new preset takes over. To add them to a preset you already have, open that chip's menu and choose Move hotspot values here.
+
+- The + Preset menu has the same look as Add action.
+
+### Reorder presets by priority
+
+Drag a preset chip to change its priority. While you drag, the chips turn into numbered slots, 1 being the strongest. When you drop, every chip slides to its new place.
+
+- Dropping a preset on the last slot now puts it last (fixed).
+
+### Presets on skin components
+
+Skin components work with presets the same way: the same chips and Editing label, New preset from this component, Move component values here, and numbered reordering. A preset you create by typing a name starts empty, as it does for hotspots.
+
+## 0.3.6
+
+### Cleaner UI
+
+- **Hotspot size** moved from Appearance into Transform.
+- Strokes, Inner shadow, Drop shadow and Backdrop filters, the things you add with +, are always the last rows of Appearance.
+- Sections are reordered: Appearance, Animation, Attached, Transform, Mask, Accessibility.
+- Callout, Tooltip and Radar now sit together in one Attached section. Add each with +, and once added all its settings show. Mask is greyed out while you edit a preset, since a mask belongs to one hotspot.
+- Right-click a craftspace in the sidebar to hide it. It also leaves Home, with its projects. Hover the empty space under the list to show hidden craftspaces again. Useful to hide client projects that are not active anymore.
+- Creating and importing a project are one New project button, on Home and in every craftspace. Empty craftspaces, scenes, overlays and skin components show an arrow to where you add the first one.
+- Live font preview as you hover over different fonts
+
+### Smaller changes
+
+- Menus and dropdowns have a lighter, consistent look.
+- Tooltips are the app's own everywhere, instead of the browser's.
+- Settings and Preferences explain each option when you hover its label, and their rows and fields share one height.
+- Show numbers in Preferences turns the panorama, hotspot and CMS row numbers on or off.
+- Callout origin and skin alignment use a nine-way picker.
+- The back arrow in the editor returns to the craftspace you opened the project from.
+- The project menu is shorter: Duplicate Project, Create Backup with Media, Move to Craftspace and Delete Project.
+- Move to Craftspace works again for projects with grouped hotspots (fixed), and the Move and Delete dialogs have a flat look.
+- Auto Floor and Fit Corners switches show their track again (fixed).
+- Dividers keep the same thickness when the app is zoomed (fixed).
+
+## 0.3.5
+
+### Redesigned ACTIONS!
+
+![](https://360creators.github.io/360crafter-releases/assets/v0.3.5/image.png)
+
+The Actions panel is now a short list per trigger. Each action is one line that says what it does, like "Go to warm\_bar\_12k" or "Wait 3 s". Click a line to edit it in a popover beside the panel, drag lines to reorder them, and add more with Add action. Most actions now read as a sentence, and Navigate to is now called Go to.
+
+### More triggers
+
+- Hover: While hovering undoes its actions when the pointer leaves. On pointer enter and On pointer leave are still there.
+- Click: On double click or tap runs its own actions.
+- Visibility: On show, On hide and While visible run when a hotspot or skin component appears or disappears.
+- Scene: On enter, On leave and While in this scene now also work for interactive images, 3D models and splats.
+
+### Wait now waits (fixed)
+
+A Wait holds back every action after it, not only camera moves and notifications. Move camera also has a duration, and can turn the view while keeping the visitor's zoom.
+
+### Hover on touch devices
+
+Phones and tablets have no hover, so the center of the screen now acts as the pointer: move a hotspot under it to hover it, like gazing. Change it in Settings, Touch &amp; hover, where an optional dot marks the center.
+
+### Shrink while panning
+
+Hotspot minimization moved out of Actions into Design, Animation, as Shrink while panning. It now also works on hotspots without a set size.
+
+### Smaller changes
+
+- Show or hide skin picks components from the same tree as the Skin panel.
+- Hotspot lists in actions have Select all.
+- The State and Breakpoint pickers only show on the Design tab, and the CMS item tab is hidden.
+- New shared link presets are called "go to".
+
+## 0.3.4
+
+### Craftspace pages from the editor
+
+![](https://360creators.github.io/360crafter-releases/assets/v0.3.4/image.png)
+
+Hover over the logo at the top of the left rail to reach the craftspace's Variables, MCP and Settings without going back to the dashboard. Each opens as a popup over the editor, with a darker look so it's clear they apply to the whole craftspace. Clicking the logo still goes back to the dashboard.
+
+- Pick a craftspace icon with the same icon picker hotspots use
+
+### A default craftspace
+
+![](https://360creators.github.io/360crafter-releases/assets/v0.3.4/image-2.png)
+
+Drag craftspaces in the sidebar to reorder them. The one on top is the default, where new projects go. Hover over it to see its Default tag.
+
+### Snapshots on export (improved)
+
+A snapshot of the project is now saved each time you download a ZIP, and before you restore another snapshot, so you can always go back. 
+
+Less thinking about saving your project and having the ability to rollback if needed, it just happens when you export.
+
+### Search engines and crawlers
+
+Two new export options: Noindex asks search engines not to list the tour, and Block crawlers adds a robots.txt that asks all crawlers to stay away.
+
+### Fixes
+
+- Cmd+C copies highlighted text within the application
+- Pressing ESC after clicking a button no longer leaves an orange focus ring on it
+- The Publish panel closes with ESC or a click outside it, including on the header
+- Tooltips inside dialogs show in front of the dialog instead of behind it
+- Move to preset creates a new preset in one click when the hotspot has none yet
+
+- File sizes below 1 GB are rounded to whole numbers
+
+## 0.3.3
+
+### Navigation arrows point the right way (fixed)
+
+Arrows made with Auto-Generate Links now point toward the scene they lead to. Before, they were turned the wrong way by twice the scene's north offset.
+
+- Set North moves a scene's navigation arrows again, and says why when none could move
+- Setting north no longer clears the GPS location of the media
+
+### See where north is
+
+After Set North, a blue line in the scene marks north, so you can check it landed where you meant. It shows only while editing, never in preview or in exported tours. Turn it off with Guide in the North section.
+
+### Maps (improved)
+
+The OpenStreetMap basemap was removed, because its servers don't allow use in distributed tours. Maps that used it now open on Light.
+
+## 0.3.2
+
+### Cleanup behind the scenes (improved)
+
+More groundwork for Crafter Cloud was done behind the scenes. Nothing changes in how 360Crafter works today.
+
+## 0.3.1
+
+### Cleanup behind the scenes (improved)
+
+A lot of code was cleaned up behind the scenes, so 360Crafter is lighter and easier to keep improving.
+
 ## 0.2.57
 
 ### The same Appearance on every hotspot (improved)
