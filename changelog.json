@@ -2,6 +2,20 @@
   "markdown": "https://360creators.github.io/360crafter-releases/changelog.md",
   "versions": [
     {
+      "version": "0.3.11",
+      "date": "2026-12-04",
+      "cards": [
+        {
+          "id": "0.3.11/show-or-hide-hotspots-by-preset",
+          "title": "Show or hide hotspots by preset",
+          "badge": "New",
+          "kind": "feature",
+          "body": "Show or hide hotspots can now pick its hotspots by preset. Under Items, choose Dynamic, add a filter, and set Field to Preset. For example, Preset includes Umbrella yellow shows or hides every yellow umbrella at once.\n\n- Choose Includes or Doesn't include.\n- Only presets applied to the hotspot itself count.\n- A hotspot you give the preset later is picked up automatically.\n- Skin buttons that show or hide hotspots have the same filter.",
+          "images": []
+        }
+      ]
+    },
+    {
       "version": "0.3.10",
       "date": "2026-12-03",
       "cards": [

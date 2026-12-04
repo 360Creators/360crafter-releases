@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.3.11
+
+### Show or hide hotspots by preset
+
+Show or hide hotspots can now pick its hotspots by preset. Under Items, choose Dynamic, add a filter, and set Field to Preset. For example, Preset includes Umbrella yellow shows or hides every yellow umbrella at once.
+
+- Choose Includes or Doesn't include.
+- Only presets applied to the hotspot itself count.
+- A hotspot you give the preset later is picked up automatically.
+- Skin buttons that show or hide hotspots have the same filter.
+
 ## 0.3.10
 
 ### One download link for every version
