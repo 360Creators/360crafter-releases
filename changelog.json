@@ -2,6 +2,28 @@
   "markdown": "https://360creators.github.io/360crafter-releases/changelog.md",
   "versions": [
     {
+      "version": "0.3.12",
+      "date": "2026-12-07",
+      "cards": [
+        {
+          "id": "0.3.12/picture-frames-around-hotspots",
+          "title": "Picture frames around hotspots",
+          "badge": "New",
+          "kind": "feature",
+          "body": "Hotspots can now have a picture frame. In Appearance, add Frame with + and pick a material: Wood, Walnut, Gold, Black or White. The frame sits around the hotspot, so a video or embed hung on a wall gets a real looking frame that tilts with its corners.\n\n- Width sets how wide the frame is.\n- Mat adds a plain border between the frame and the picture, with its own color.\n- The frame follows Rounding, so Circle gives an oval frame.\n- Drop shadow falls from the frame.\n- Works on video, text, box and embed hotspots, and can be saved in a preset.",
+          "images": []
+        },
+        {
+          "id": "0.3.12/pick-a-color-from-the-screen",
+          "title": "Pick a color from the screen",
+          "badge": "New",
+          "kind": "feature",
+          "body": "Every color picker now has an eyedropper next to the color field. Click it, then click anywhere on screen, such as the panorama or an image, to use that color. The opacity you set stays the same. Press Esc to cancel.",
+          "images": []
+        }
+      ]
+    },
+    {
       "version": "0.3.11",
       "date": "2026-12-04",
       "cards": [

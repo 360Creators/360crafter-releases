@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.3.12
+
+### Picture frames around hotspots
+
+Hotspots can now have a picture frame. In Appearance, add Frame with + and pick a material: Wood, Walnut, Gold, Black or White. The frame sits around the hotspot, so a video or embed hung on a wall gets a real looking frame that tilts with its corners.
+
+- Width sets how wide the frame is.
+- Mat adds a plain border between the frame and the picture, with its own color.
+- The frame follows Rounding, so Circle gives an oval frame.
+- Drop shadow falls from the frame.
+- Works on video, text, box and embed hotspots, and can be saved in a preset.
+
+### Pick a color from the screen
+
+Every color picker now has an eyedropper next to the color field. Click it, then click anywhere on screen, such as the panorama or an image, to use that color. The opacity you set stays the same. Press Esc to cancel.
+
 ## 0.3.11
 
 ### Show or hide hotspots by preset
