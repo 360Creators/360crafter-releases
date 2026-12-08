@@ -1,5 +1,35 @@
 # Changelog
 
+## 0.3.13
+
+### Surfaces: hang hotspots flat on walls, floors and ceilings
+
+Draw a surface over a wall, floor or ceiling, and every embed or video hotspot you drop on it lies flat against it. No more lining up yaw, pitch and roll by hand.
+
+- Click the square next to New group in the hotspot list to add a surface, then drag its corners onto the wall's corners.
+- Or fit a hotspot with Fit corners and choose Save as surface.
+- Corners snap to the corners of other surfaces, so you can build a whole room. Hold Option (Alt) to place a corner freely.
+- Drag a hotspot onto a surface and it hangs there, tilting with the wall. Hold Option (Alt) while dropping to leave it loose.
+- Surfaces are listed above the hotspots, with the hotspots that hang on them inside. The eye hides those hotspots.
+- Surfaces only show in the editor, never in the published tour.
+
+### A grid on every surface
+
+Select a surface to give it a grid. Set the number of cells across and down, and turn on Snap to grid. A hotspot dropped on the surface then moves to the middle of its cell and resizes to fill it, which makes a row of paintings line up evenly.
+
+### Copy surfaces to other scenes
+
+Select surfaces, press Cmd/Ctrl+C, open another scene and press Cmd/Ctrl+V. The surfaces are pasted with the hotspots on them, in the same places. Handy for scenes shot from the same spot.
+
+### Move through lists with the keyboard
+
+The hotspot list and the skin component tree now work more keyboard friendly.
+
+- Up and down arrows select the row above or below.
+- Right arrow opens a group, surface or container, left arrow closes it, or moves up to the one that holds it.
+- Cmd/Ctrl+A selects everything. With several selected, the left and right arrows close or open them all at once.
+- Cmd/Ctrl-click and Shift-click select several surfaces.
+
 ## 0.3.12
 
 ### Picture frames around hotspots

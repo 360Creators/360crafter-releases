@@ -2,6 +2,44 @@
   "markdown": "https://360creators.github.io/360crafter-releases/changelog.md",
   "versions": [
     {
+      "version": "0.3.13",
+      "date": "2026-12-08",
+      "cards": [
+        {
+          "id": "0.3.13/surfaces-hang-hotspots-flat-on-walls-floors-and-ceilings",
+          "title": "Surfaces: hang hotspots flat on walls, floors and ceilings",
+          "badge": "New",
+          "kind": "feature",
+          "body": "Draw a surface over a wall, floor or ceiling, and every embed or video hotspot you drop on it lies flat against it. No more lining up yaw, pitch and roll by hand.\n\n- Click the square next to New group in the hotspot list to add a surface, then drag its corners onto the wall's corners.\n- Or fit a hotspot with Fit corners and choose Save as surface.\n- Corners snap to the corners of other surfaces, so you can build a whole room. Hold Option (Alt) to place a corner freely.\n- Drag a hotspot onto a surface and it hangs there, tilting with the wall. Hold Option (Alt) while dropping to leave it loose.\n- Surfaces are listed above the hotspots, with the hotspots that hang on them inside. The eye hides those hotspots.\n- Surfaces only show in the editor, never in the published tour.",
+          "images": []
+        },
+        {
+          "id": "0.3.13/a-grid-on-every-surface",
+          "title": "A grid on every surface",
+          "badge": "New",
+          "kind": "feature",
+          "body": "Select a surface to give it a grid. Set the number of cells across and down, and turn on Snap to grid. A hotspot dropped on the surface then moves to the middle of its cell and resizes to fill it, which makes a row of paintings line up evenly.",
+          "images": []
+        },
+        {
+          "id": "0.3.13/copy-surfaces-to-other-scenes",
+          "title": "Copy surfaces to other scenes",
+          "badge": "New",
+          "kind": "feature",
+          "body": "Select surfaces, press Cmd/Ctrl+C, open another scene and press Cmd/Ctrl+V. The surfaces are pasted with the hotspots on them, in the same places. Handy for scenes shot from the same spot.",
+          "images": []
+        },
+        {
+          "id": "0.3.13/move-through-lists-with-the-keyboard",
+          "title": "Move through lists with the keyboard",
+          "badge": "New",
+          "kind": "feature",
+          "body": "The hotspot list and the skin component tree now work more keyboard friendly.\n\n- Up and down arrows select the row above or below.\n- Right arrow opens a group, surface or container, left arrow closes it, or moves up to the one that holds it.\n- Cmd/Ctrl+A selects everything. With several selected, the left and right arrows close or open them all at once.\n- Cmd/Ctrl-click and Shift-click select several surfaces.",
+          "images": []
+        }
+      ]
+    },
+    {
       "version": "0.3.12",
       "date": "2026-12-07",
       "cards": [
