@@ -1,5 +1,71 @@
 # Changelog
 
+## 0.3.14
+
+### Snap hotspots to the grid lines
+
+Drag a hotspot over a surface and its edges snap onto the grid lines, so a row of paintings lines up without measuring. It's on for every surface and can be switched off per surface with Snap to lines.
+
+- The lines it snaps to light up while you drag, with a tag saying which part rests on them: Left edge, Right edge, Top edge, Bottom edge, Center or Middle.
+- The handles on those lines turn teal, so you see which side is held.
+- Snapping only pulls when an edge comes close, so you can still place a hotspot freely between lines.
+- Hold Option (Alt) to drop without snapping.
+- Fit to cell (the former Snap to grid) now fills the whole cell.
+
+### Move surfaces like hotspots
+
+Drag a surface by its middle to slide it along its wall, and the hotspots hanging on it move along. Surfaces show in the hotspot list even before anything hangs on them, with the new surface icon.
+
+### Colors for select options
+
+Every option of a Select field can have its own color, picked with the usual color picker. The options show as colored pills in the CMS, and [hotspot.status.color] gives a hotspot the color of its current option.
+
+### Show text only when a condition holds (experimental)
+
+Write [if hotspot.status = Available]$[hotspot.rent]/mo[/if] and the price only shows on available floors. A line that only held a hidden condition disappears completely. Turn it on under User preferences, Experimental features, Conditional text.
+
+### Include linked tours in the export
+
+A tour that links to other projects can take them along. Switch on Include in this export in the Export panel, and each linked tour is exported into its own folder with working links in both directions. The export size counts them too.
+
+### See and shrink large images
+
+Images set in a hotspot's Appearance show their size and dimensions in the Image menu and when you hover them, and a large one gets an amber dot. They are now listed under Assets as well.
+
+- Optimize an image at Light, Balanced or Strong, each with its result shown before you choose.
+- Point at a level to see it on the hotspot first.
+- The original is kept: go back to it any time, or choose Keep optimized.
+- Optimize large images in Assets does them all at once.
+
+### Paste images and numbers
+
+Paste an image from the clipboard straight into a hotspot's Image field. Pasting values like $20,000/mo into a Number field keeps just the number.
+
+### Smoother scene changes
+
+Opening a tour from the start, or following a link into another project, no longer flashes a dark screen or a scene without its hotspots. The current scene stays until the next one is ready with its hotspots.
+
+### Linked projects open on their default view
+
+Go to another project now lands on the start scene's default view. Choose the current camera view instead if you want to keep looking the same way.
+
+### Projects on the dashboard
+
+Double-click a project's name to rename it. Right-click a project and choose Update thumbnail to pick one of its scenes or import an image.
+
+### AI assistants can draw surfaces
+
+Over MCP an assistant can list surfaces, draw new ones from their corners, change them and hang hotspots on them. It also gets the values callouts accept, so it can set up a clickable callout in a preset.
+
+### Fixes
+
+- Duplicating a project no longer brings along scenes that were in the trash.
+- CMS sorting puts Floor 2 before Floor 10.
+- Clicking a callout circle opens that hotspot, not a neighbour below it.
+- An opened callout card stays next to its line when the mouse moves away.
+- A skin icon's padding shows on the canvas when it was copied in from another project.
+- The color picker closes when you click outside it.
+
 ## 0.3.13
 
 ### Surfaces: hang hotspots flat on walls, floors and ceilings

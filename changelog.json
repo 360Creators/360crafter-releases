@@ -2,6 +2,108 @@
   "markdown": "https://360creators.github.io/360crafter-releases/changelog.md",
   "versions": [
     {
+      "version": "0.3.14",
+      "date": "2026-12-09",
+      "cards": [
+        {
+          "id": "0.3.14/snap-hotspots-to-the-grid-lines",
+          "title": "Snap hotspots to the grid lines",
+          "badge": "New",
+          "kind": "feature",
+          "body": "Drag a hotspot over a surface and its edges snap onto the grid lines, so a row of paintings lines up without measuring. It's on for every surface and can be switched off per surface with Snap to lines.\n\n- The lines it snaps to light up while you drag, with a tag saying which part rests on them: Left edge, Right edge, Top edge, Bottom edge, Center or Middle.\n- The handles on those lines turn teal, so you see which side is held.\n- Snapping only pulls when an edge comes close, so you can still place a hotspot freely between lines.\n- Hold Option (Alt) to drop without snapping.\n- Fit to cell (the former Snap to grid) now fills the whole cell.",
+          "images": []
+        },
+        {
+          "id": "0.3.14/move-surfaces-like-hotspots",
+          "title": "Move surfaces like hotspots",
+          "badge": "New",
+          "kind": "feature",
+          "body": "Drag a surface by its middle to slide it along its wall, and the hotspots hanging on it move along. Surfaces show in the hotspot list even before anything hangs on them, with the new surface icon.",
+          "images": []
+        },
+        {
+          "id": "0.3.14/colors-for-select-options",
+          "title": "Colors for select options",
+          "badge": "New",
+          "kind": "feature",
+          "body": "Every option of a Select field can have its own color, picked with the usual color picker. The options show as colored pills in the CMS, and [hotspot.status.color] gives a hotspot the color of its current option.",
+          "images": []
+        },
+        {
+          "id": "0.3.14/show-text-only-when-a-condition-holds",
+          "title": "Show text only when a condition holds",
+          "badge": "Experimental",
+          "kind": "feature",
+          "body": "Write [if hotspot.status = Available]$[hotspot.rent]/mo[/if] and the price only shows on available floors. A line that only held a hidden condition disappears completely. Turn it on under User preferences, Experimental features, Conditional text.",
+          "images": []
+        },
+        {
+          "id": "0.3.14/include-linked-tours-in-the-export",
+          "title": "Include linked tours in the export",
+          "badge": "New",
+          "kind": "feature",
+          "body": "A tour that links to other projects can take them along. Switch on Include in this export in the Export panel, and each linked tour is exported into its own folder with working links in both directions. The export size counts them too.",
+          "images": []
+        },
+        {
+          "id": "0.3.14/see-and-shrink-large-images",
+          "title": "See and shrink large images",
+          "badge": "New",
+          "kind": "feature",
+          "body": "Images set in a hotspot's Appearance show their size and dimensions in the Image menu and when you hover them, and a large one gets an amber dot. They are now listed under Assets as well.\n\n- Optimize an image at Light, Balanced or Strong, each with its result shown before you choose.\n- Point at a level to see it on the hotspot first.\n- The original is kept: go back to it any time, or choose Keep optimized.\n- Optimize large images in Assets does them all at once.",
+          "images": []
+        },
+        {
+          "id": "0.3.14/paste-images-and-numbers",
+          "title": "Paste images and numbers",
+          "badge": "New",
+          "kind": "feature",
+          "body": "Paste an image from the clipboard straight into a hotspot's Image field. Pasting values like $20,000/mo into a Number field keeps just the number.",
+          "images": []
+        },
+        {
+          "id": "0.3.14/smoother-scene-changes",
+          "title": "Smoother scene changes",
+          "badge": "New",
+          "kind": "feature",
+          "body": "Opening a tour from the start, or following a link into another project, no longer flashes a dark screen or a scene without its hotspots. The current scene stays until the next one is ready with its hotspots.",
+          "images": []
+        },
+        {
+          "id": "0.3.14/linked-projects-open-on-their-default-view",
+          "title": "Linked projects open on their default view",
+          "badge": "New",
+          "kind": "feature",
+          "body": "Go to another project now lands on the start scene's default view. Choose the current camera view instead if you want to keep looking the same way.",
+          "images": []
+        },
+        {
+          "id": "0.3.14/projects-on-the-dashboard",
+          "title": "Projects on the dashboard",
+          "badge": "New",
+          "kind": "feature",
+          "body": "Double-click a project's name to rename it. Right-click a project and choose Update thumbnail to pick one of its scenes or import an image.",
+          "images": []
+        },
+        {
+          "id": "0.3.14/ai-assistants-can-draw-surfaces",
+          "title": "AI assistants can draw surfaces",
+          "badge": "New",
+          "kind": "feature",
+          "body": "Over MCP an assistant can list surfaces, draw new ones from their corners, change them and hang hotspots on them. It also gets the values callouts accept, so it can set up a clickable callout in a preset.",
+          "images": []
+        },
+        {
+          "id": "0.3.14/fixes",
+          "title": "Fixes",
+          "badge": "Fixed",
+          "kind": "fixes",
+          "body": "- Duplicating a project no longer brings along scenes that were in the trash.\n- CMS sorting puts Floor 2 before Floor 10.\n- Clicking a callout circle opens that hotspot, not a neighbour below it.\n- An opened callout card stays next to its line when the mouse moves away.\n- A skin icon's padding shows on the canvas when it was copied in from another project.\n- The color picker closes when you click outside it.",
+          "images": []
+        }
+      ]
+    },
+    {
       "version": "0.3.13",
       "date": "2026-12-08",
       "cards": [
