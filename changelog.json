@@ -2,6 +2,68 @@
   "markdown": "https://360creators.github.io/360crafter-releases/changelog.md",
   "versions": [
     {
+      "version": "0.3.16",
+      "date": "2026-12-10",
+      "cards": [
+        {
+          "id": "0.3.16/reorder-cms-columns-by-dragging",
+          "title": "Reorder CMS columns by dragging",
+          "badge": "New",
+          "kind": "feature",
+          "body": "Drag a column header in the CMS to move the column. The Show As column is now hidden by default.",
+          "images": []
+        },
+        {
+          "id": "0.3.16/scene-fields-in-text-variables",
+          "title": "Scene fields in text variables",
+          "badge": "New",
+          "kind": "feature",
+          "body": "Text variables accept \\[scene.field\\] as well as \\[panorama.field\\].",
+          "images": []
+        },
+        {
+          "id": "0.3.16/fit-and-align-images-in-media-scenes",
+          "title": "Fit and align images in media scenes",
+          "badge": "New",
+          "kind": "feature",
+          "body": "Media scenes in the image viewer can fit inside or fill the view, and you can choose how the image is aligned.",
+          "images": []
+        },
+        {
+          "id": "0.3.16/show-hide-and-delete-the-whole-selection",
+          "title": "Show, hide and delete the whole selection",
+          "badge": "Improved",
+          "kind": "feature",
+          "body": "With several hotspots selected, the eye and trash buttons act on all of them.",
+          "images": []
+        },
+        {
+          "id": "0.3.16/delete-in-an-action-popup",
+          "title": "Delete in an action popup",
+          "badge": "Fixed",
+          "kind": "fixes",
+          "body": "Pressing Delete while an action popup is open no longer deletes hotspots, but the action instead.",
+          "images": []
+        },
+        {
+          "id": "0.3.16/lighter-cms-popovers",
+          "title": "Lighter CMS popovers",
+          "badge": "Improved",
+          "kind": "feature",
+          "body": "CMS popovers and the date picker use the lighter, rounded look of the rest of the editor.",
+          "images": []
+        },
+        {
+          "id": "0.3.16/bundled-tours-keep-their-settings",
+          "title": "Bundled tours keep their settings",
+          "badge": "Fixed",
+          "kind": "fixes",
+          "body": "A tour bundled into an export now uses its own tour settings.",
+          "images": []
+        }
+      ]
+    },
+    {
       "version": "0.3.15",
       "date": "2026-12-10",
       "cards": [

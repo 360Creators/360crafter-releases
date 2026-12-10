@@ -1,5 +1,35 @@
 # Changelog
 
+## 0.3.16
+
+### Reorder CMS columns by dragging
+
+Drag a column header in the CMS to move the column. The Show As column is now hidden by default.
+
+### Scene fields in text variables
+
+Text variables accept \[scene.field\] as well as \[panorama.field\].
+
+### Fit and align images in media scenes
+
+Media scenes in the image viewer can fit inside or fill the view, and you can choose how the image is aligned.
+
+### Show, hide and delete the whole selection (improved)
+
+With several hotspots selected, the eye and trash buttons act on all of them.
+
+### Delete in an action popup (fixed)
+
+Pressing Delete while an action popup is open no longer deletes hotspots, but the action instead.
+
+### Lighter CMS popovers (improved)
+
+CMS popovers and the date picker use the lighter, rounded look of the rest of the editor.
+
+### Bundled tours keep their settings (fixed)
+
+A tour bundled into an export now uses its own tour settings.
+
 ## 0.3.15
 
 ### Link preview in exported tours
