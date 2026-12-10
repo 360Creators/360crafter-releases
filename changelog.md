@@ -1,5 +1,41 @@
 # Changelog
 
+## 0.3.15
+
+### Link preview in exported tours
+
+The Export panel now has a Sharing section, so a tour you export as a ZIP can have its own title, description and image when someone shares the link.
+
+- Set them under Sharing, with a preview of how the link will look.
+- Enter the Tour URL, the address where you will host the tour, so the image can show. Without it the title and description are still included.
+- They are saved with the project, so the next export starts from the same values.
+
+### Images you import stay in Assets (improved)
+
+An image you import or paste into a hotspot's Appearance is now kept in Assets. Resetting the image on that hotspot no longer takes it out of the list, so you can pick it again for another hotspot, or remove it from the Assets page when you are done with it.
+
+### Exported tours with pasted images open again (improved)
+
+A tour with images pasted or imported into hotspots could stay black after you uploaded it, because the export copied those images into its CMS file as well, making it tens of megabytes. The CMS file now points at the exported image files, so it stays small and the tour opens right away.
+
+A hotspot that opens a linked tour exported along with it now works on storage hosts such as S3 too, instead of showing an error page.
+
+Large images in the skin are exported as files too, so a tour with one starts sooner.
+
+Published linked tours load much faster: their panorama tiles and tour data are now kept by the CDN, instead of being fetched from storage on every visit.
+
+### Count hotspots in text (experimental)
+
+Write [count hotspot.preset = Red] in a text and it shows how many hotspots in the panorama use the Red preset, so a label like Red (21) keeps itself up to date. Any field works, for example [count hotspot.status = Available]. [count] on its own counts every hotspot, and or and and combine conditions, as in [count hotspot.preset = Red or hotspot.preset = Yellow]. [hotspot.preset] shows a hotspot's presets. Part of Conditional text under User preferences, Experimental features.
+
+### Copy actions to other hotspots and skin components
+
+Right-click an action to copy it, or a trigger such as On click or tap to copy all its actions. Right-click below the actions to copy them all. Then right-click on another hotspot or skin component to paste, in either direction: pasted onto a trigger, the actions run on that trigger, so hover actions can become click actions.
+
+### Clickable shapes inside custom HTML hotspots
+
+In a custom HTML hotspot, a shape inside an SVG marked with data-action, such as a parking spot drawn as a polygon, now takes the click and runs the hotspot's actions, also when the SVG around it is set to let clicks through.
+
 ## 0.3.14
 
 ### Snap hotspots to the grid lines

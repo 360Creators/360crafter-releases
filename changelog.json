@@ -2,6 +2,60 @@
   "markdown": "https://360creators.github.io/360crafter-releases/changelog.md",
   "versions": [
     {
+      "version": "0.3.15",
+      "date": "2026-12-10",
+      "cards": [
+        {
+          "id": "0.3.15/link-preview-in-exported-tours",
+          "title": "Link preview in exported tours",
+          "badge": "New",
+          "kind": "feature",
+          "body": "The Export panel now has a Sharing section, so a tour you export as a ZIP can have its own title, description and image when someone shares the link.\n\n- Set them under Sharing, with a preview of how the link will look.\n- Enter the Tour URL, the address where you will host the tour, so the image can show. Without it the title and description are still included.\n- They are saved with the project, so the next export starts from the same values.",
+          "images": []
+        },
+        {
+          "id": "0.3.15/images-you-import-stay-in-assets",
+          "title": "Images you import stay in Assets",
+          "badge": "Improved",
+          "kind": "feature",
+          "body": "An image you import or paste into a hotspot's Appearance is now kept in Assets. Resetting the image on that hotspot no longer takes it out of the list, so you can pick it again for another hotspot, or remove it from the Assets page when you are done with it.",
+          "images": []
+        },
+        {
+          "id": "0.3.15/exported-tours-with-pasted-images-open-again",
+          "title": "Exported tours with pasted images open again",
+          "badge": "Improved",
+          "kind": "feature",
+          "body": "A tour with images pasted or imported into hotspots could stay black after you uploaded it, because the export copied those images into its CMS file as well, making it tens of megabytes. The CMS file now points at the exported image files, so it stays small and the tour opens right away.\n\nA hotspot that opens a linked tour exported along with it now works on storage hosts such as S3 too, instead of showing an error page.\n\nLarge images in the skin are exported as files too, so a tour with one starts sooner.\n\nPublished linked tours load much faster: their panorama tiles and tour data are now kept by the CDN, instead of being fetched from storage on every visit.",
+          "images": []
+        },
+        {
+          "id": "0.3.15/count-hotspots-in-text",
+          "title": "Count hotspots in text",
+          "badge": "Experimental",
+          "kind": "feature",
+          "body": "Write [count hotspot.preset = Red] in a text and it shows how many hotspots in the panorama use the Red preset, so a label like Red (21) keeps itself up to date. Any field works, for example [count hotspot.status = Available]. [count] on its own counts every hotspot, and or and and combine conditions, as in [count hotspot.preset = Red or hotspot.preset = Yellow]. [hotspot.preset] shows a hotspot's presets. Part of Conditional text under User preferences, Experimental features.",
+          "images": []
+        },
+        {
+          "id": "0.3.15/copy-actions-to-other-hotspots-and-skin-components",
+          "title": "Copy actions to other hotspots and skin components",
+          "badge": "New",
+          "kind": "feature",
+          "body": "Right-click an action to copy it, or a trigger such as On click or tap to copy all its actions. Right-click below the actions to copy them all. Then right-click on another hotspot or skin component to paste, in either direction: pasted onto a trigger, the actions run on that trigger, so hover actions can become click actions.",
+          "images": []
+        },
+        {
+          "id": "0.3.15/clickable-shapes-inside-custom-html-hotspots",
+          "title": "Clickable shapes inside custom HTML hotspots",
+          "badge": "New",
+          "kind": "feature",
+          "body": "In a custom HTML hotspot, a shape inside an SVG marked with data-action, such as a parking spot drawn as a polygon, now takes the click and runs the hotspot's actions, also when the SVG around it is set to let clicks through.",
+          "images": []
+        }
+      ]
+    },
+    {
       "version": "0.3.14",
       "date": "2026-12-09",
       "cards": [
