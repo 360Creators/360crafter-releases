@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.3.17
+
+### Go To can keep the current version
+
+A Go To action can now prefer the scene's version you are on, such as the same date in a construction log or night instead of day. Choose "+ prefer a version" at the end of the action. 360Crafter finds the versions from your Scenes fields, and with dates it picks the closest earlier one when there is no exact match. Navigation buttons stay highlighted on every version of their scene.
+
+### License window
+
+A license now works on up to 3 devices. When you activate a fourth, the License window lets you choose one to remove. If you pay in installments, it also shows how many payments you have made.
+
 ## 0.3.16
 
 ### Reorder CMS columns by dragging
