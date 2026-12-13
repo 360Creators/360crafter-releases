@@ -2,6 +2,44 @@
   "markdown": "https://360creators.github.io/360crafter-releases/changelog.md",
   "versions": [
     {
+      "version": "0.4.1",
+      "date": "2026-12-13",
+      "cards": [
+        {
+          "id": "0.4.1/published-tours-load-much-faster",
+          "title": "Published tours load much faster",
+          "badge": "Improved",
+          "kind": "feature",
+          "body": "A published tour now downloads a fraction of what it used to before it appears. Images pasted into hotspots go out as separate files instead of inside the tour data, maps and other optional parts load only when a tour uses them, and a tour carries only the icons it uses. The viewer is cached by browsers and the CDN, so returning visitors start right away, and tour pages refresh within 3 minutes of a new publish.",
+          "images": []
+        },
+        {
+          "id": "0.4.1/smoother-moves-between-linked-tours",
+          "title": "Smoother moves between linked tours",
+          "badge": "Improved",
+          "kind": "feature",
+          "body": "Following a link to another tour keeps the current tour on screen while the next one loads, instead of flashing black. Linked tours included in an export share one viewer, so moving between them is quicker and the export is smaller.",
+          "images": []
+        },
+        {
+          "id": "0.4.1/compress-videos",
+          "title": "Compress videos",
+          "badge": "New",
+          "kind": "feature",
+          "body": "Video hotspots get Light, Balanced and Strong in the Video File menu, with the size each one gives. Compressing happens in the app, and you can go back to the original or keep the compressed video, just like optimizing images. Switching back to a level you already made is instant.",
+          "images": []
+        },
+        {
+          "id": "0.4.1/smaller-fixes",
+          "title": "Smaller fixes",
+          "badge": "Fixed",
+          "kind": "fixes",
+          "body": "- Exports no longer include the originals of optimized images.\n- Favicon and social image uploads in the publish panel work again.\n- The image optimize menu no longer flickers while you point at a level.\n- Production shows as published right after publishing.",
+          "images": []
+        }
+      ]
+    },
+    {
       "version": "0.3.17",
       "date": "2026-12-11",
       "cards": [

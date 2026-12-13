@@ -1,5 +1,26 @@
 # Changelog
 
+## 0.4.1
+
+### Published tours load much faster (improved)
+
+A published tour now downloads a fraction of what it used to before it appears. Images pasted into hotspots go out as separate files instead of inside the tour data, maps and other optional parts load only when a tour uses them, and a tour carries only the icons it uses. The viewer is cached by browsers and the CDN, so returning visitors start right away, and tour pages refresh within 3 minutes of a new publish.
+
+### Smoother moves between linked tours (improved)
+
+Following a link to another tour keeps the current tour on screen while the next one loads, instead of flashing black. Linked tours included in an export share one viewer, so moving between them is quicker and the export is smaller.
+
+### Compress videos
+
+Video hotspots get Light, Balanced and Strong in the Video File menu, with the size each one gives. Compressing happens in the app, and you can go back to the original or keep the compressed video, just like optimizing images. Switching back to a level you already made is instant.
+
+### Smaller fixes (fixed)
+
+- Exports no longer include the originals of optimized images.
+- Favicon and social image uploads in the publish panel work again.
+- The image optimize menu no longer flickers while you point at a level.
+- Production shows as published right after publishing.
+
 ## 0.3.17
 
 ### Go To can keep the current version
