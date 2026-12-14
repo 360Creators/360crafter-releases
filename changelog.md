@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.4
+
+### Behind-the-scenes optimizations (improved)
+
+We reorganized parts of 360Crafter behind the scenes. Nothing changes in how you work, but it makes the app easier to keep fast and reliable in future updates.
+
 ## 0.4.3
 
 ### Faster republishing (improved)

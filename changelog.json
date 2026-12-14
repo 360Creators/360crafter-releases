@@ -2,6 +2,20 @@
   "markdown": "https://360creators.github.io/360crafter-releases/changelog.md",
   "versions": [
     {
+      "version": "0.4.4",
+      "date": "2026-12-14",
+      "cards": [
+        {
+          "id": "0.4.4/behind-the-scenes-optimizations",
+          "title": "Behind-the-scenes optimizations",
+          "badge": "Improved",
+          "kind": "feature",
+          "body": "We reorganized parts of 360Crafter behind the scenes. Nothing changes in how you work, but it makes the app easier to keep fast and reliable in future updates.",
+          "images": []
+        }
+      ]
+    },
+    {
       "version": "0.4.3",
       "date": "2026-12-14",
       "cards": [
