@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.4.2
+
+### Published tours start even sooner (improved)
+
+A published tour starts loading its first scene the moment the page opens, while the player is still downloading. The player is about 400 KB smaller: 3D models, collection lists, PDFs and zoomable images load only in tours that have them. Every page of a tour shares one stylesheet, which browsers keep.
+
+### Lighter tour data (improved)
+
+Uploaded fonts, image icons and images in hotspot styles go out as separate files. A tour no longer downloads them before it appears, an icon used by many hotspots is downloaded once, and a font loads only where text uses it.
+
+### Live tables don't hold the tour back (improved)
+
+Tables kept in sync with a Google Sheet, Baserow or Airtable now load in the background. The tour starts with the exported rows and switches to the live ones when they arrive.
+
 ## 0.4.1
 
 ### Published tours load much faster (improved)

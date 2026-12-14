@@ -2,6 +2,36 @@
   "markdown": "https://360creators.github.io/360crafter-releases/changelog.md",
   "versions": [
     {
+      "version": "0.4.2",
+      "date": "2026-12-14",
+      "cards": [
+        {
+          "id": "0.4.2/published-tours-start-even-sooner",
+          "title": "Published tours start even sooner",
+          "badge": "Improved",
+          "kind": "feature",
+          "body": "A published tour starts loading its first scene the moment the page opens, while the player is still downloading. The player is about 400 KB smaller: 3D models, collection lists, PDFs and zoomable images load only in tours that have them. Every page of a tour shares one stylesheet, which browsers keep.",
+          "images": []
+        },
+        {
+          "id": "0.4.2/lighter-tour-data",
+          "title": "Lighter tour data",
+          "badge": "Improved",
+          "kind": "feature",
+          "body": "Uploaded fonts, image icons and images in hotspot styles go out as separate files. A tour no longer downloads them before it appears, an icon used by many hotspots is downloaded once, and a font loads only where text uses it.",
+          "images": []
+        },
+        {
+          "id": "0.4.2/live-tables-don-t-hold-the-tour-back",
+          "title": "Live tables don't hold the tour back",
+          "badge": "Improved",
+          "kind": "feature",
+          "body": "Tables kept in sync with a Google Sheet, Baserow or Airtable now load in the background. The tour starts with the exported rows and switches to the live ones when they arrive.",
+          "images": []
+        }
+      ]
+    },
+    {
       "version": "0.4.1",
       "date": "2026-12-13",
       "cards": [
