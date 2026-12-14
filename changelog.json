@@ -2,6 +2,36 @@
   "markdown": "https://360creators.github.io/360crafter-releases/changelog.md",
   "versions": [
     {
+      "version": "0.4.3",
+      "date": "2026-12-14",
+      "cards": [
+        {
+          "id": "0.4.3/faster-republishing",
+          "title": "Faster republishing",
+          "badge": "Improved",
+          "kind": "feature",
+          "body": "Publishing a tour again only uploads files that changed. After a settings change, only the tour's pages and data go up again, not every image, video and script.",
+          "images": []
+        },
+        {
+          "id": "0.4.3/behind-the-scenes-optimizations",
+          "title": "Behind-the-scenes optimizations",
+          "badge": "Improved",
+          "kind": "feature",
+          "body": "We reorganized parts of 360Crafter behind the scenes. Nothing changes in how you work, but it makes the app easier to keep fast and reliable in future updates.",
+          "images": []
+        },
+        {
+          "id": "0.4.3/fixes",
+          "title": "Fixes",
+          "badge": "Fixed",
+          "kind": "fixes",
+          "body": "- Pressing Enter while editing a surface now finishes it, instead of adding a new surface.\n- Exported and published tours no longer go black on scenes with a zoomable image, map, 3D model or PDF.\n- Placing a return hotspot after dropping a panorama no longer stays on \"Loading target panorama…\".\n- Cmd-Z removes the last point while drawing a polygon.\n- The Show HTML elements option is gone from the accessibility settings, so tours no longer show element labels such as `<div>` over their content.\n- Masks work on icon, text and embed hotspots: clicks on the hotspot add points, and the cut-out shows on embeds.\n- Clicking outside a hotspot while editing its mask finishes the mask and deselects the hotspot.",
+          "images": []
+        }
+      ]
+    },
+    {
       "version": "0.4.2",
       "date": "2026-12-14",
       "cards": [

@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.4.3
+
+### Faster republishing (improved)
+
+Publishing a tour again only uploads files that changed. After a settings change, only the tour's pages and data go up again, not every image, video and script.
+
+### Behind-the-scenes optimizations (improved)
+
+We reorganized parts of 360Crafter behind the scenes. Nothing changes in how you work, but it makes the app easier to keep fast and reliable in future updates.
+
+### Fixes
+
+- Pressing Enter while editing a surface now finishes it, instead of adding a new surface.
+- Exported and published tours no longer go black on scenes with a zoomable image, map, 3D model or PDF.
+- Placing a return hotspot after dropping a panorama no longer stays on "Loading target panorama…".
+- Cmd-Z removes the last point while drawing a polygon.
+- The Show HTML elements option is gone from the accessibility settings, so tours no longer show element labels such as `<div>` over their content.
+- Masks work on icon, text and embed hotspots: clicks on the hotspot add points, and the cut-out shows on embeds.
+- Clicking outside a hotspot while editing its mask finishes the mask and deselects the hotspot.
+
 ## 0.4.2
 
 ### Published tours start even sooner (improved)
