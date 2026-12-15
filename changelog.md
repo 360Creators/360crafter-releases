@@ -1,5 +1,31 @@
 # Changelog
 
+## 0.4.5
+
+### Free up space
+
+Settings, Snapshots, Free up space finds media files a project no longer uses and deletes them, including the originals of compressed videos and optimized images. Files that only old snapshots still use are listed with those snapshots, so you can delete them and free that space too.
+
+Compressing a video or optimizing an image no longer asks you to keep the result. You can switch back to the original until you free up space.
+
+### Snapshots bring back the whole project (improved)
+
+Restoring a snapshot now also brings back scene images you replaced since, and scenes you deleted. Scenes added after the snapshot move to the trash, and restoring the snapshot saved just before brings them back.
+
+Backup with media is now called Save Project ZIP. It makes a copy of the project to take elsewhere, while snapshots stay inside 360Crafter.
+
+### Behind-the-scenes optimizations (improved)
+
+We reorganized parts of 360Crafter behind the scenes. Nothing changes in how you work, but it makes the app easier to keep fast and reliable in future updates.
+
+### Fixes
+
+- Restoring a snapshot works again: its confirmation now shows on top of Settings instead of behind it.
+- Restoring a snapshot also restores the skin in the open editor.
+- The first click when drawing a polygon sets its first point again, also right after you moved a hotspot or dragged out a new one.
+- The editor no longer shows color variables from a project opened earlier, so it shows the same colors as the published tour.
+- Moving a project to another craftspace names the craftspace variables it uses that are missing there, and copies them along.
+
 ## 0.4.4
 
 ### Behind-the-scenes optimizations (improved)

@@ -2,6 +2,44 @@
   "markdown": "https://360creators.github.io/360crafter-releases/changelog.md",
   "versions": [
     {
+      "version": "0.4.5",
+      "date": "2026-12-15",
+      "cards": [
+        {
+          "id": "0.4.5/free-up-space",
+          "title": "Free up space",
+          "badge": "New",
+          "kind": "feature",
+          "body": "Settings, Snapshots, Free up space finds media files a project no longer uses and deletes them, including the originals of compressed videos and optimized images. Files that only old snapshots still use are listed with those snapshots, so you can delete them and free that space too.\n\nCompressing a video or optimizing an image no longer asks you to keep the result. You can switch back to the original until you free up space.",
+          "images": []
+        },
+        {
+          "id": "0.4.5/snapshots-bring-back-the-whole-project",
+          "title": "Snapshots bring back the whole project",
+          "badge": "Improved",
+          "kind": "feature",
+          "body": "Restoring a snapshot now also brings back scene images you replaced since, and scenes you deleted. Scenes added after the snapshot move to the trash, and restoring the snapshot saved just before brings them back.\n\nBackup with media is now called Save Project ZIP. It makes a copy of the project to take elsewhere, while snapshots stay inside 360Crafter.",
+          "images": []
+        },
+        {
+          "id": "0.4.5/behind-the-scenes-optimizations",
+          "title": "Behind-the-scenes optimizations",
+          "badge": "Improved",
+          "kind": "feature",
+          "body": "We reorganized parts of 360Crafter behind the scenes. Nothing changes in how you work, but it makes the app easier to keep fast and reliable in future updates.",
+          "images": []
+        },
+        {
+          "id": "0.4.5/fixes",
+          "title": "Fixes",
+          "badge": "Fixed",
+          "kind": "fixes",
+          "body": "- Restoring a snapshot works again: its confirmation now shows on top of Settings instead of behind it.\n- Restoring a snapshot also restores the skin in the open editor.\n- The first click when drawing a polygon sets its first point again, also right after you moved a hotspot or dragged out a new one.\n- The editor no longer shows color variables from a project opened earlier, so it shows the same colors as the published tour.\n- Moving a project to another craftspace names the craftspace variables it uses that are missing there, and copies them along.",
+          "images": []
+        }
+      ]
+    },
+    {
       "version": "0.4.4",
       "date": "2026-12-14",
       "cards": [
