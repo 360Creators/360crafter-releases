@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.4.6
+
+### Behind-the-scenes optimizations (improved)
+
+We reorganized parts of 360Crafter behind the scenes. Nothing changes in how you work, but it makes the app easier to keep fast and reliable in future updates.
+
+### Fixes
+
+- Right-clicking hotspots in the view shows the same menu as the hotspot list, so Group, Change Hotspot Type and the Custom Style submenus open again, and Copy, Paste and Link to Panoramas are there too.
+- Renaming several hotspots at once starts from the names the list shows, so a text hotspot keeps its text in its new name.
+
 ## 0.4.5
 
 ### Free up space
