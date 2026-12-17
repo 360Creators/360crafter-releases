@@ -1,5 +1,26 @@
 # Changelog
 
+## 0.4.7
+
+### Clip intros
+
+A scene's Intro can now be a clip: a short video that ends inside the scene's own 360 panorama. The clip leaves the panorama out and fills it in from the scene as it plays, so one clip can open any tour. Hotspots appear inside the panorama as the clip reaches it, and fade in once they are ready.
+
+Choose Clip under the scene's Intro and import a .crafterclip file. In an exported tour, the clip starts as soon as the page opens, before the rest of the tour has loaded.
+
+### Load screens show right away
+
+In exported tours, the load screen now appears as soon as the page opens, instead of after the viewer has loaded.
+
+### Linked tours need a place to go
+
+Export and publish now wait until every tour this one links to is either included in the export or has an address where it's hosted. The tour's row in the Export panel says what is missing, so links never open nothing.
+
+### Fixes
+
+- Publishing to production no longer fails with "Export ZIP is missing media files" when an included linked tour has a video on its load screen.
+- Margins of items in a flex or grid box, and side paddings of text, apply as soon as the tour opens, not only after an edit.
+
 ## 0.4.6
 
 ### Behind-the-scenes optimizations (improved)

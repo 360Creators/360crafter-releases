@@ -2,6 +2,44 @@
   "markdown": "https://360creators.github.io/360crafter-releases/changelog.md",
   "versions": [
     {
+      "version": "0.4.7",
+      "date": "2026-12-17",
+      "cards": [
+        {
+          "id": "0.4.7/clip-intros",
+          "title": "Clip intros",
+          "badge": "New",
+          "kind": "feature",
+          "body": "A scene's Intro can now be a clip: a short video that ends inside the scene's own 360 panorama. The clip leaves the panorama out and fills it in from the scene as it plays, so one clip can open any tour. Hotspots appear inside the panorama as the clip reaches it, and fade in once they are ready.\n\nChoose Clip under the scene's Intro and import a .crafterclip file. In an exported tour, the clip starts as soon as the page opens, before the rest of the tour has loaded.",
+          "images": []
+        },
+        {
+          "id": "0.4.7/load-screens-show-right-away",
+          "title": "Load screens show right away",
+          "badge": "New",
+          "kind": "feature",
+          "body": "In exported tours, the load screen now appears as soon as the page opens, instead of after the viewer has loaded.",
+          "images": []
+        },
+        {
+          "id": "0.4.7/linked-tours-need-a-place-to-go",
+          "title": "Linked tours need a place to go",
+          "badge": "New",
+          "kind": "feature",
+          "body": "Export and publish now wait until every tour this one links to is either included in the export or has an address where it's hosted. The tour's row in the Export panel says what is missing, so links never open nothing.",
+          "images": []
+        },
+        {
+          "id": "0.4.7/fixes",
+          "title": "Fixes",
+          "badge": "Fixed",
+          "kind": "fixes",
+          "body": "- Publishing to production no longer fails with \"Export ZIP is missing media files\" when an included linked tour has a video on its load screen.\n- Margins of items in a flex or grid box, and side paddings of text, apply as soon as the tour opens, not only after an edit.",
+          "images": []
+        }
+      ]
+    },
+    {
       "version": "0.4.6",
       "date": "2026-12-17",
       "cards": [
