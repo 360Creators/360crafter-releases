@@ -2,6 +2,20 @@
   "markdown": "https://360creators.github.io/360crafter-releases/changelog.md",
   "versions": [
     {
+      "version": "0.4.11",
+      "date": "2026-12-18",
+      "cards": [
+        {
+          "id": "0.4.11/behind-the-scenes",
+          "title": "Behind the scenes",
+          "badge": "Improved",
+          "kind": "feature",
+          "body": "Nothing changes in the app in this version. It changes how releases are prepared: a new version is only published after it has been checked and confirmed.",
+          "images": []
+        }
+      ]
+    },
+    {
       "version": "0.4.10",
       "date": "2026-12-18",
       "cards": [

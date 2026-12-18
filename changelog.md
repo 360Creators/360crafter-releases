@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.11
+
+### Behind the scenes (improved)
+
+Nothing changes in the app in this version. It changes how releases are prepared: a new version is only published after it has been checked and confirmed.
+
 ## 0.4.10
 
 ### Partial panoramas
