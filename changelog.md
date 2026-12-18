@@ -1,5 +1,33 @@
 # Changelog
 
+## 0.4.9
+
+### Projected images
+
+A projected image is a piece of the panorama, edited and laid back exactly where it was cut from. Use it to show a room with other furniture, another floor or a new wall color.
+
+Click Projected Image in the hotspot bar, then drag over the area you want. 360Crafter saves the crop as a PNG and opens its folder. Edit it in any image editor and drop it back on the panorama: it lands on the same pixels, no lining up needed. If the file was renamed, 360Crafter finds its place by looking for it in the panorama.
+
+Each crop starts a group whose first image, Original, is the panorama as it is, so a spot can always switch back. Add more versions with the image button on the group's row, or by dropping files on it. A projected image can be moved but not resized, and the arrow keys nudge it one panorama pixel at a time (ten with Shift).
+
+### Groups that show one at a time
+
+Groups have two new switches. Only one visible shows one of the group's hotspots at a time: showing one, from an action or the eye in the list, hides the others. Next on click lets visitors click the shown hotspot to switch to the next one, looping back to the first.
+
+### Virtual staging through MCP
+
+AI assistants connected through MCP can crop a panorama, add new versions of a crop, and choose which version a group shows.
+
+## 0.4.8
+
+### Behind-the-scenes optimizations (improved)
+
+We reorganized parts of 360Crafter behind the scenes. Nothing changes in how you work, but it makes the app easier to keep fast and reliable in future updates.
+
+### Fixes
+
+- Embeds in the skin open only addresses that start with https://, like embed hotspots already do.
+
 ## 0.4.7
 
 ### Clip intros
