@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.4.10
+
+### Partial panoramas
+
+A panorama no longer has to cover the whole sphere. Set the HFOV of a 180° shot or a wide strip in the panorama's settings, and it shows at its real shape instead of stretched all the way around. The rest of the sphere stays black and the camera stays on the image.
+
+Imported tours keep a partial panorama's span, and projected images on it land on the right pixels.
+
+### More of an imported tour comes along (improved)
+
+Importing a 3DVista project now brings every hotspot with its icon, not only the ones that open a scene. What a hotspot does comes along wherever 360Crafter can do the same:
+
+- Links open their web page, on hotspots and skin buttons
+- Popups with a web page, photo or video, and custom windows, become skin popups
+- Hover effects show and hide other hotspots
+- Hotspots that open or close part of the skin keep doing so
+
+The import summary names anything that still can't come along, such as scripts.
+
 ## 0.4.9
 
 ### Projected images
