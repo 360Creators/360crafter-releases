@@ -1,5 +1,54 @@
 # Changelog
 
+## 0.4.12
+
+### Imported tours keep their SkinCMS data
+
+Importing a tour that uses SkinCMS now connects the same Airtable tables in the CMS, kept in sync. Hotspots and buttons that opened a record show their card with that record, so titles, descriptions, badges and colors come from Airtable again.
+
+If the craftspace's Airtable token can't read the base, the import asks for one with the data.records:read and schema.bases:read scopes.
+
+### Image galleries
+
+An image can show several pictures. Add more in its new Gallery section, or set its Image File to a CMS image field that holds several images. Visitors page through them with arrows, dots or a swipe, and Loop decides whether the last picture leads back to the first. Each can be switched off.
+
+The new Image gallery action turns a gallery from a skin button or a hotspot: pick Next or Previous and the image it turns.
+
+### Several images in one CMS field
+
+An Image field can hold several images. Turn on Allow multiple images when you add it, or Multiple images when you edit it. Add pictures with Add or by dropping several files on the cell, and remove one with its ×. Airtable attachment fields with more than one picture now keep all of them.
+
+### Lock hotspots
+
+A locked hotspot stays where it is. In the editor it can't be dragged, resized or rotated, and clicks pass through it to whatever is behind, so a large image over the scene no longer gets in the way. Visitors never notice.
+
+Hover a row in the hotspot list and click the lock next to the eye. Locked rows keep showing it. To lock several at once, select them and choose Lock in the right-click menu.
+
+### Match any filter
+
+The filters of Show or hide hotspots can now match All, as before, or Any. With Any, one action shows or hides every hotspot that has one of several presets.
+
+### Video fields
+
+CMS tables can now have Video columns, next to Image and Audio. Upload or drop an MP4, WebM or MOV file into a cell, and a skin video plays it from a token like \[hotspot.video\].
+
+Airtable attachment fields that hold videos come in as Video fields, with the files copied into the project.
+
+Click a video cell to play the clip.
+
+### Show skin with a record
+
+Show or hide skin can open a CMS record as it shows a component.
+
+### Credentials Page
+
+Each craftspace has a Credentials page. It shows the Airtable token by its ID, lists the tables that use it, and lets you change or remove it.
+
+### Fixes
+
+- Showing or hiding hotspots no longer makes the view zoom in and out for a moment.
+- Copying Airtable files shows which file it's on and how much has come down, and tries a dropped download again.
+
 ## 0.4.11
 
 ### Behind the scenes (improved)

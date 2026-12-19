@@ -2,6 +2,84 @@
   "markdown": "https://360creators.github.io/360crafter-releases/changelog.md",
   "versions": [
     {
+      "version": "0.4.12",
+      "date": "2026-12-19",
+      "cards": [
+        {
+          "id": "0.4.12/imported-tours-keep-their-skincms-data",
+          "title": "Imported tours keep their SkinCMS data",
+          "badge": "New",
+          "kind": "feature",
+          "body": "Importing a tour that uses SkinCMS now connects the same Airtable tables in the CMS, kept in sync. Hotspots and buttons that opened a record show their card with that record, so titles, descriptions, badges and colors come from Airtable again.\n\nIf the craftspace's Airtable token can't read the base, the import asks for one with the data.records:read and schema.bases:read scopes.",
+          "images": []
+        },
+        {
+          "id": "0.4.12/image-galleries",
+          "title": "Image galleries",
+          "badge": "New",
+          "kind": "feature",
+          "body": "An image can show several pictures. Add more in its new Gallery section, or set its Image File to a CMS image field that holds several images. Visitors page through them with arrows, dots or a swipe, and Loop decides whether the last picture leads back to the first. Each can be switched off.\n\nThe new Image gallery action turns a gallery from a skin button or a hotspot: pick Next or Previous and the image it turns.",
+          "images": []
+        },
+        {
+          "id": "0.4.12/several-images-in-one-cms-field",
+          "title": "Several images in one CMS field",
+          "badge": "New",
+          "kind": "feature",
+          "body": "An Image field can hold several images. Turn on Allow multiple images when you add it, or Multiple images when you edit it. Add pictures with Add or by dropping several files on the cell, and remove one with its ×. Airtable attachment fields with more than one picture now keep all of them.",
+          "images": []
+        },
+        {
+          "id": "0.4.12/lock-hotspots",
+          "title": "Lock hotspots",
+          "badge": "New",
+          "kind": "feature",
+          "body": "A locked hotspot stays where it is. In the editor it can't be dragged, resized or rotated, and clicks pass through it to whatever is behind, so a large image over the scene no longer gets in the way. Visitors never notice.\n\nHover a row in the hotspot list and click the lock next to the eye. Locked rows keep showing it. To lock several at once, select them and choose Lock in the right-click menu.",
+          "images": []
+        },
+        {
+          "id": "0.4.12/match-any-filter",
+          "title": "Match any filter",
+          "badge": "New",
+          "kind": "feature",
+          "body": "The filters of Show or hide hotspots can now match All, as before, or Any. With Any, one action shows or hides every hotspot that has one of several presets.",
+          "images": []
+        },
+        {
+          "id": "0.4.12/video-fields",
+          "title": "Video fields",
+          "badge": "New",
+          "kind": "feature",
+          "body": "CMS tables can now have Video columns, next to Image and Audio. Upload or drop an MP4, WebM or MOV file into a cell, and a skin video plays it from a token like \\[hotspot.video\\].\n\nAirtable attachment fields that hold videos come in as Video fields, with the files copied into the project.\n\nClick a video cell to play the clip.",
+          "images": []
+        },
+        {
+          "id": "0.4.12/show-skin-with-a-record",
+          "title": "Show skin with a record",
+          "badge": "New",
+          "kind": "feature",
+          "body": "Show or hide skin can open a CMS record as it shows a component.",
+          "images": []
+        },
+        {
+          "id": "0.4.12/credentials-page",
+          "title": "Credentials Page",
+          "badge": "New",
+          "kind": "feature",
+          "body": "Each craftspace has a Credentials page. It shows the Airtable token by its ID, lists the tables that use it, and lets you change or remove it.",
+          "images": []
+        },
+        {
+          "id": "0.4.12/fixes",
+          "title": "Fixes",
+          "badge": "Fixed",
+          "kind": "fixes",
+          "body": "- Showing or hiding hotspots no longer makes the view zoom in and out for a moment.\n- Copying Airtable files shows which file it's on and how much has come down, and tries a dropped download again.",
+          "images": []
+        }
+      ]
+    },
+    {
       "version": "0.4.11",
       "date": "2026-12-18",
       "cards": [
