@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.4.13
+
+### PDF fields
+
+CMS tables can now have PDF columns, next to Image, Audio and Video. Upload or drop a PDF into a cell. The cell shows the top of its first page, and a click opens the whole document.
+
+A skin PDF reader can show a CMS PDF. Type a token like \[reports.report\_file\] in its PDF file and choose Use CMS field.
+
+Airtable attachment fields that hold PDFs come in as PDF fields, with the files copied into the project. A field that came in as text before now turns into a PDF field on its next Sync.
+
+### Fixes
+
+- While Airtable files are copied, which file it's on and how much has come down show on a line of their own.
+- Image, audio, video and PDF cells synced from Airtable stay blank when they have no file.
+
 ## 0.4.12
 
 ### Imported tours keep their SkinCMS data

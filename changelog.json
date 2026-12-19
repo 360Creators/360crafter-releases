@@ -2,6 +2,28 @@
   "markdown": "https://360creators.github.io/360crafter-releases/changelog.md",
   "versions": [
     {
+      "version": "0.4.13",
+      "date": "2026-12-19",
+      "cards": [
+        {
+          "id": "0.4.13/pdf-fields",
+          "title": "PDF fields",
+          "badge": "New",
+          "kind": "feature",
+          "body": "CMS tables can now have PDF columns, next to Image, Audio and Video. Upload or drop a PDF into a cell. The cell shows the top of its first page, and a click opens the whole document.\n\nA skin PDF reader can show a CMS PDF. Type a token like \\[reports.report\\_file\\] in its PDF file and choose Use CMS field.\n\nAirtable attachment fields that hold PDFs come in as PDF fields, with the files copied into the project. A field that came in as text before now turns into a PDF field on its next Sync.",
+          "images": []
+        },
+        {
+          "id": "0.4.13/fixes",
+          "title": "Fixes",
+          "badge": "Fixed",
+          "kind": "fixes",
+          "body": "- While Airtable files are copied, which file it's on and how much has come down show on a line of their own.\n- Image, audio, video and PDF cells synced from Airtable stay blank when they have no file.",
+          "images": []
+        }
+      ]
+    },
+    {
       "version": "0.4.12",
       "date": "2026-12-19",
       "cards": [
