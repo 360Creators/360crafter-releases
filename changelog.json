@@ -2,6 +2,20 @@
   "markdown": "https://360creators.github.io/360crafter-releases/changelog.md",
   "versions": [
     {
+      "version": "0.4.15",
+      "date": "2026-12-21",
+      "cards": [
+        {
+          "id": "0.4.15/signed-windows-installers",
+          "title": "Signed Windows installers",
+          "badge": "New",
+          "kind": "feature",
+          "body": "Windows installers are now signed by 360Creators, so Windows shows a verified publisher instead of \"Unknown publisher\".",
+          "images": []
+        }
+      ]
+    },
+    {
       "version": "0.4.14",
       "date": "2026-12-21",
       "cards": [

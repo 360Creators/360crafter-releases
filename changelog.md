@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.15
+
+### Signed Windows installers
+
+Windows installers are now signed by 360Creators, so Windows shows a verified publisher instead of "Unknown publisher".
+
 ## 0.4.14
 
 ### Guide (experimental)
