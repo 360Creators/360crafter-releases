@@ -2,6 +2,33 @@
   "markdown": "https://360creators.github.io/360crafter-releases/changelog.md",
   "versions": [
     {
+      "version": "0.4.14",
+      "date": "2026-12-21",
+      "cards": [
+        {
+          "id": "0.4.14/guide",
+          "title": "Guide",
+          "badge": "Experimental",
+          "kind": "feature",
+          "body": "Guide turns a tour into a story told with the camera. Under the viewer, a timeline lines up shots: each one a scene and a view, held for a few seconds or until the visitor presses Next. Between shots the camera moves, cuts, fades, slides or walks to the next scene. Turn it on under User preferences, Experimental features, Guide.\n\nPress Record to make a take. Explore records the camera as you look around in Preview and turns it into shots. Narrate plays the guide while you talk over it. A take can hold your voice, your webcam and the mouse pointer, and each can be switched on or off afterwards. The recordings are listed in Assets.\n\nPick a video format (16:9, 1:1, 4:5 or 9:16) and the viewer takes that shape, so you see the frame the video will have. Export video saves the guide as an MP4 with your voice. On the free plan it carries a Made with 360Crafter badge.\n\n- Several guides per project, for different audiences, one of which can start when the tour opens\n- A skin Video set to Guide camera shows the webcam, styled like any skin element\n- Guide actions for buttons and hotspots: Start, Play or pause, Previous, Next and Exit\n- Imported tours with an auto-pilot come in as a guide\n- Undo, redo, Shift-click to select several shots, and Space to play from the mouse",
+          "images": [
+            {
+              "url": "https://360creators.github.io/360crafter-releases/assets/v0.4.14/image.png",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "id": "0.4.14/license-terms-before-you-update",
+          "title": "License terms before you update",
+          "badge": "New",
+          "kind": "feature",
+          "body": "When an update comes with a new license agreement, 360Crafter now shows it before anything downloads. Accept it to update, or keep the version you have. Nothing changes until you agree.",
+          "images": []
+        }
+      ]
+    },
+    {
       "version": "0.4.13",
       "date": "2026-12-19",
       "cards": [

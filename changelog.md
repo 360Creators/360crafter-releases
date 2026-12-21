@@ -1,5 +1,27 @@
 # Changelog
 
+## 0.4.14
+
+### Guide (experimental)
+
+![](https://360creators.github.io/360crafter-releases/assets/v0.4.14/image.png)
+
+Guide turns a tour into a story told with the camera. Under the viewer, a timeline lines up shots: each one a scene and a view, held for a few seconds or until the visitor presses Next. Between shots the camera moves, cuts, fades, slides or walks to the next scene. Turn it on under User preferences, Experimental features, Guide.
+
+Press Record to make a take. Explore records the camera as you look around in Preview and turns it into shots. Narrate plays the guide while you talk over it. A take can hold your voice, your webcam and the mouse pointer, and each can be switched on or off afterwards. The recordings are listed in Assets.
+
+Pick a video format (16:9, 1:1, 4:5 or 9:16) and the viewer takes that shape, so you see the frame the video will have. Export video saves the guide as an MP4 with your voice. On the free plan it carries a Made with 360Crafter badge.
+
+- Several guides per project, for different audiences, one of which can start when the tour opens
+- A skin Video set to Guide camera shows the webcam, styled like any skin element
+- Guide actions for buttons and hotspots: Start, Play or pause, Previous, Next and Exit
+- Imported tours with an auto-pilot come in as a guide
+- Undo, redo, Shift-click to select several shots, and Space to play from the mouse
+
+### License terms before you update
+
+When an update comes with a new license agreement, 360Crafter now shows it before anything downloads. Accept it to update, or keep the version you have. Nothing changes until you agree.
+
 ## 0.4.13
 
 ### PDF fields
