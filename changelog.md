@@ -1,5 +1,29 @@
 # Changelog
 
+## 0.4.16
+
+### Do more with AI assistants
+
+AI assistants connected over MCP can now work on much more of your project, always the one you have open.
+
+- Add, rename and reorder scenes, set default views and north, and write accessibility text
+- Set what hotspots say and do, their hover and phone styles, and copy them to other scenes
+- Test a hotspot in Preview and check the tour for loose ends
+- Create and update CMS tables, connect a Google Sheet or Baserow view, and add CMS lists to the skin
+- Work with assets, project variables, floorplan and map pins, and project settings
+- Ask how something works, and have the assistant point at it on screen
+
+Claude Desktop also offers ready-made requests, such as Check my tour and Link my scenes. If you connected Claude Desktop before, connect it again to get them.
+
+### Simpler MCP permissions
+
+Set a whole group of commands to Allowed, Ask or Off, or open a group to set them one by one. Turning MCP access on asks you to confirm that what the assistant reads and sees is sent to the company behind it. One assistant connects at a time, and the screen shows which one. Turning access off and on again puts every setting back to its default.
+
+### Small changes
+
+- The account menu shows the app version
+- The Analytics settings remind you to mention Umami in your privacy policy
+
 ## 0.4.15
 
 ### Signed Windows installers
