@@ -2,6 +2,25 @@
   "markdown": "https://360creators.github.io/360crafter-releases/changelog.md",
   "versions": [
     {
+      "version": "0.4.17",
+      "date": "2026-12-28",
+      "cards": [
+        {
+          "id": "0.4.17/publish-to-google-street-view",
+          "title": "Publish to Google Street View",
+          "badge": "Experimental",
+          "kind": "feature",
+          "body": "Put your 360 panoramas on Google Maps and link them to a business. Turn it on under User preferences, Experimental. You connect it with your own free Google Cloud project, and Google asks you to sign in again every 7 days.\n\n- Place panoramas on a map, set their direction and floor, and get arrows from your navigation hotspots\n- See your photos with their views, and download or remove them\n- Import a tour from Street View as a new project, with its arrows",
+          "images": [
+            {
+              "url": "https://360creators.github.io/360crafter-releases/assets/v0.4.17/image.png",
+              "caption": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
       "version": "0.4.16",
       "date": "2026-12-26",
       "cards": [

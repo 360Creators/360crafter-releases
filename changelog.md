@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.4.17
+
+### Publish to Google Street View (experimental)
+
+![](https://360creators.github.io/360crafter-releases/assets/v0.4.17/image.png)
+
+Put your 360 panoramas on Google Maps and link them to a business. Turn it on under User preferences, Experimental. You connect it with your own free Google Cloud project, and Google asks you to sign in again every 7 days.
+
+- Place panoramas on a map, set their direction and floor, and get arrows from your navigation hotspots
+- See your photos with their views, and download or remove them
+- Import a tour from Street View as a new project, with its arrows
+
 ## 0.4.16
 
 ### Do more with AI assistants
