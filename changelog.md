@@ -1,5 +1,70 @@
 # Changelog
 
+## 0.4.20
+
+### Brand
+
+![](https://360creators.github.io/360crafter-releases/assets/v0.4.20/image.png)
+
+Fill in your logo, company name, color, contact details and social links once, and use them in every project of a craftspace.
+
+- Find it on the new Brand page next to Variables, or from the top of the skin Library
+- Templates take your logo, links and color, and follow when you change them
+- A button or logo with nothing filled in is left out of the tour
+- An Open URL action can pick your website, email, phone or a social link
+- A project can override any field under Settings
+- The craftspace icon moved here from craftspace Settings
+
+### Ready-made skin templates
+
+![](https://360creators.github.io/360crafter-releases/assets/v0.4.20/image-2.png)
+
+The Library now has previews and new templates: scene menu, floorplan panel, welcome card, info side panel, contact card, social links, language switcher, audio guide button, gallery popup, product cards and call-to-action bar.
+
+- They use your brand color once you set one
+- The scene menu connects to your Scenes table and its button shows whether it is open
+
+### More hotspot animations
+
+![](https://360creators.github.io/360crafter-releases/assets/v0.4.20/image-3.png)
+
+Ripple, Bounce, Float, Breathe, Wiggle and Shine join Pulse and Glow. Hover an effect in the list to see it on your hotspot.
+
+### Find a setting with Cmd+F (improved)
+
+![](https://360creators.github.io/360crafter-releases/assets/v0.4.20/image-4.png)
+
+On any Design tab, press Cmd+F (Ctrl+F on Windows) and type a label such as "background" to show only the matching settings. Press Escape to see everything again.
+
+### Easier text variables (improved)
+
+The list that opens when you type \[ is shorter and clearer.
+
+- Each table has an icon, and group, target and the lines of a text open from inside their parent
+- Open URL only offers things that can be opened
+- Text fields no longer offer images and other files
+
+### Simpler position and North (improved)
+
+- Skin position is two fields. Click the arrow in a field to measure from the other side
+- The North line only shows while you work on the North settings
+- The update window shows the size of the download
+
+### Fixes
+
+- Text typed into a skin element with a preset no longer disappears
+- Rounding of separate corners works again on skin elements
+- Feather follows the rounded corners of a hotspot
+- A sideways menu scrolls with the mouse wheel instead of zooming
+- Hotspots no longer get stuck while dragging to the edge of the view
+- Unlinking a preset now sticks
+- Blue labels only appear for choices you made yourself
+- Dragging a number such as a stroke offset is smooth and saves the final value
+- Properties in the scene menu opens the scene settings
+- An old "Failed to load panorama" message no longer stays on screen
+- Export and publish create missing panorama tiles, so "Regenerate tiles" is gone
+- A project color named "primary" no longer changes the editor's own buttons
+
 ## 0.4.19
 
 ### Preset and local actions together (improved)

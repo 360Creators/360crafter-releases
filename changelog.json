@@ -2,6 +2,88 @@
   "markdown": "https://360creators.github.io/360crafter-releases/changelog.md",
   "versions": [
     {
+      "version": "0.4.20",
+      "date": "2026-12-28",
+      "cards": [
+        {
+          "id": "0.4.20/brand",
+          "title": "Brand",
+          "badge": "New",
+          "kind": "feature",
+          "body": "Fill in your logo, company name, color, contact details and social links once, and use them in every project of a craftspace.\n\n- Find it on the new Brand page next to Variables, or from the top of the skin Library\n- Templates take your logo, links and color, and follow when you change them\n- A button or logo with nothing filled in is left out of the tour\n- An Open URL action can pick your website, email, phone or a social link\n- A project can override any field under Settings\n- The craftspace icon moved here from craftspace Settings",
+          "images": [
+            {
+              "url": "https://360creators.github.io/360crafter-releases/assets/v0.4.20/image.png",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "id": "0.4.20/ready-made-skin-templates",
+          "title": "Ready-made skin templates",
+          "badge": "New",
+          "kind": "feature",
+          "body": "The Library now has previews and new templates: scene menu, floorplan panel, welcome card, info side panel, contact card, social links, language switcher, audio guide button, gallery popup, product cards and call-to-action bar.\n\n- They use your brand color once you set one\n- The scene menu connects to your Scenes table and its button shows whether it is open",
+          "images": [
+            {
+              "url": "https://360creators.github.io/360crafter-releases/assets/v0.4.20/image-2.png",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "id": "0.4.20/more-hotspot-animations",
+          "title": "More hotspot animations",
+          "badge": "New",
+          "kind": "feature",
+          "body": "Ripple, Bounce, Float, Breathe, Wiggle and Shine join Pulse and Glow. Hover an effect in the list to see it on your hotspot.",
+          "images": [
+            {
+              "url": "https://360creators.github.io/360crafter-releases/assets/v0.4.20/image-3.png",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "id": "0.4.20/find-a-setting-with-cmd-f",
+          "title": "Find a setting with Cmd+F",
+          "badge": "Improved",
+          "kind": "feature",
+          "body": "On any Design tab, press Cmd+F (Ctrl+F on Windows) and type a label such as \"background\" to show only the matching settings. Press Escape to see everything again.",
+          "images": [
+            {
+              "url": "https://360creators.github.io/360crafter-releases/assets/v0.4.20/image-4.png",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "id": "0.4.20/easier-text-variables",
+          "title": "Easier text variables",
+          "badge": "Improved",
+          "kind": "feature",
+          "body": "The list that opens when you type \\[ is shorter and clearer.\n\n- Each table has an icon, and group, target and the lines of a text open from inside their parent\n- Open URL only offers things that can be opened\n- Text fields no longer offer images and other files",
+          "images": []
+        },
+        {
+          "id": "0.4.20/simpler-position-and-north",
+          "title": "Simpler position and North",
+          "badge": "Improved",
+          "kind": "feature",
+          "body": "- Skin position is two fields. Click the arrow in a field to measure from the other side\n- The North line only shows while you work on the North settings\n- The update window shows the size of the download",
+          "images": []
+        },
+        {
+          "id": "0.4.20/fixes",
+          "title": "Fixes",
+          "badge": "Fixed",
+          "kind": "fixes",
+          "body": "- Text typed into a skin element with a preset no longer disappears\n- Rounding of separate corners works again on skin elements\n- Feather follows the rounded corners of a hotspot\n- A sideways menu scrolls with the mouse wheel instead of zooming\n- Hotspots no longer get stuck while dragging to the edge of the view\n- Unlinking a preset now sticks\n- Blue labels only appear for choices you made yourself\n- Dragging a number such as a stroke offset is smooth and saves the final value\n- Properties in the scene menu opens the scene settings\n- An old \"Failed to load panorama\" message no longer stays on screen\n- Export and publish create missing panorama tiles, so \"Regenerate tiles\" is gone\n- A project color named \"primary\" no longer changes the editor's own buttons",
+          "images": []
+        }
+      ]
+    },
+    {
       "version": "0.4.19",
       "date": "2026-12-28",
       "cards": [
