@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.4.18
+
+### Walk navigation (experimental)
+
+![](https://360creators.github.io/360crafter-releases/assets/v0.4.18/image.png)
+
+Move through a tour like in Google Street View. A disc with an arrow follows the mouse across the floor, and a click slides to the next panorama. Turn it on under User preferences, Experimental, then in Project settings under Navigation.
+
+- An X marks where the next panorama is, for arrows placed below eye level
+- Navigation hotspots are hidden, and you can show all of them or one at a time
+- Choose the arrow color, disc color and size
+
+### Street View import fixes
+
+- Imported arrows now sit on the floor, at the distance to the next panorama
+- Changing a panorama's north direction keeps the height of its arrows
+- Importing a photo without a usable direction no longer breaks the panorama panel
+
 ## 0.4.17
 
 ### Publish to Google Street View (experimental)
