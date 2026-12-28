@@ -1,5 +1,55 @@
 # Changelog
 
+## 0.4.19
+
+### Preset and local actions together (improved)
+
+![](https://360creators.github.io/360crafter-releases/assets/v0.4.19/image-2.png)
+
+The Actions tab now shows an item's own actions and its presets' actions in one list, and they can all run together. This works on hotspots, skin elements and scenes.
+
+- Actions from a preset are tagged with the preset's name, in blue while you edit that preset
+- New projects run them together. Existing projects that would behave differently ask you first, and you can switch under Project Settings, Actions
+- The add button under a trigger now says which kind of action it adds
+- Lists now use the same preset's actions as the rest of the skin
+- Editing a preset's actions no longer removes the element's own actions
+
+### Bring in published tours
+
+![](https://360creators.github.io/360crafter-releases/assets/v0.4.19/image.png)
+
+Import from has a new choice, Exported tour. Pick a published tour's index.html or index.htm to turn it back into a project, for when the original is gone.
+
+- A 360Crafter tour comes back with its panoramas, hotspots, skin and CMS tables, along with any tours exported with it
+- Published tours from other tour software import too, with a review of what comes across
+- The arrow next to New Project opens the import choices
+- Imported tours keep flat video hotspots and text shadows, and links that led to a 360° video now go to the panorama after it
+
+### Skin popups and text
+
+- Indent body text with the new toolbar buttons or Tab
+- Gallery arrows, zoom and video buttons no longer trigger the click action of the box around them
+- A box's click area is now called Anywhere inside or Background only, and new popups start with Background only
+- A click or hover action that can't run because Mouse Events is off now says so
+- Click is now the first choice when adding an action
+
+### Layout fixes (check your existing tours)
+
+Elements placed from the right or bottom of a box with padding now stay inside that padding, the same as elements placed from the left or top. In existing tours they can move inward.
+
+- Images, videos, embeds and PDFs now follow the box's padding and their own margin
+- Lists and items in a list can be placed from the right or bottom
+- Resizing with the handles no longer jumps inside a padded box
+- An empty line is no longer forced under a heading or list at the end of a text
+
+### Columns and image galleries in the CMS
+
+- Select one or more column headers (Cmd-click or Shift-click) to hide or delete them together, and undo a delete with Cmd+Z
+- Linked Scene can now be hidden
+- Drag the images in a gallery cell to change their order, and click one to see it large
+- Pick a CMS image field from the Image File menu to show all of its pictures as a gallery
+- Pasting into a long text field keeps list numbers, bullets and paragraph gaps
+
 ## 0.4.18
 
 ### Walk navigation (experimental)

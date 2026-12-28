@@ -2,6 +2,62 @@
   "markdown": "https://360creators.github.io/360crafter-releases/changelog.md",
   "versions": [
     {
+      "version": "0.4.19",
+      "date": "2026-12-28",
+      "cards": [
+        {
+          "id": "0.4.19/preset-and-local-actions-together",
+          "title": "Preset and local actions together",
+          "badge": "Improved",
+          "kind": "feature",
+          "body": "The Actions tab now shows an item's own actions and its presets' actions in one list, and they can all run together. This works on hotspots, skin elements and scenes.\n\n- Actions from a preset are tagged with the preset's name, in blue while you edit that preset\n- New projects run them together. Existing projects that would behave differently ask you first, and you can switch under Project Settings, Actions\n- The add button under a trigger now says which kind of action it adds\n- Lists now use the same preset's actions as the rest of the skin\n- Editing a preset's actions no longer removes the element's own actions",
+          "images": [
+            {
+              "url": "https://360creators.github.io/360crafter-releases/assets/v0.4.19/image-2.png",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "id": "0.4.19/bring-in-published-tours",
+          "title": "Bring in published tours",
+          "badge": "New",
+          "kind": "feature",
+          "body": "Import from has a new choice, Exported tour. Pick a published tour's index.html or index.htm to turn it back into a project, for when the original is gone.\n\n- A 360Crafter tour comes back with its panoramas, hotspots, skin and CMS tables, along with any tours exported with it\n- Published tours from other tour software import too, with a review of what comes across\n- The arrow next to New Project opens the import choices\n- Imported tours keep flat video hotspots and text shadows, and links that led to a 360° video now go to the panorama after it",
+          "images": [
+            {
+              "url": "https://360creators.github.io/360crafter-releases/assets/v0.4.19/image.png",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "id": "0.4.19/skin-popups-and-text",
+          "title": "Skin popups and text",
+          "badge": "New",
+          "kind": "feature",
+          "body": "- Indent body text with the new toolbar buttons or Tab\n- Gallery arrows, zoom and video buttons no longer trigger the click action of the box around them\n- A box's click area is now called Anywhere inside or Background only, and new popups start with Background only\n- A click or hover action that can't run because Mouse Events is off now says so\n- Click is now the first choice when adding an action",
+          "images": []
+        },
+        {
+          "id": "0.4.19/layout-fixes-check-your-existing-tours",
+          "title": "Layout fixes (check your existing tours)",
+          "badge": "New",
+          "kind": "feature",
+          "body": "Elements placed from the right or bottom of a box with padding now stay inside that padding, the same as elements placed from the left or top. In existing tours they can move inward.\n\n- Images, videos, embeds and PDFs now follow the box's padding and their own margin\n- Lists and items in a list can be placed from the right or bottom\n- Resizing with the handles no longer jumps inside a padded box\n- An empty line is no longer forced under a heading or list at the end of a text",
+          "images": []
+        },
+        {
+          "id": "0.4.19/columns-and-image-galleries-in-the-cms",
+          "title": "Columns and image galleries in the CMS",
+          "badge": "New",
+          "kind": "feature",
+          "body": "- Select one or more column headers (Cmd-click or Shift-click) to hide or delete them together, and undo a delete with Cmd+Z\n- Linked Scene can now be hidden\n- Drag the images in a gallery cell to change their order, and click one to see it large\n- Pick a CMS image field from the Image File menu to show all of its pictures as a gallery\n- Pasting into a long text field keeps list numbers, bullets and paragraph gaps",
+          "images": []
+        }
+      ]
+    },
+    {
       "version": "0.4.18",
       "date": "2026-12-28",
       "cards": [
