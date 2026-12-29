@@ -1,5 +1,42 @@
 # Changelog
 
+## 0.4.21
+
+### Connections (improved)
+
+![](https://360creators.github.io/360crafter-releases/assets/v0.4.21/image.png)
+
+Everything a craftspace connects to is now on one Connections page: what you use on top, and the rest listed by kind with a Connect button.
+
+- It replaces the Credentials and MCP pages
+- Each connection explains its setup in steps, including which permissions an Airtable token needs
+- Baserow and Google Sheets are marked Per project, because their tables are linked inside a project instead of on a craftspace level.
+
+### Walk navigation arrows (experimental)
+
+![](https://360creators.github.io/360crafter-releases/assets/v0.4.21/image-3.png)
+
+Add arrows to your skin that point toward the places you can walk to and turn with the view.
+
+- Add them from the Library or from Project settings under Walk navigation
+- A new Show X marks option controls the marks on the floor
+
+### ChatGPT and several AI apps
+
+![](https://360creators.github.io/360crafter-releases/assets/v0.4.21/image-2.png)
+
+Inside the craftspace Connections page, click Add to ChatGPT and 360Crafter sets itself up in the ChatGPT desktop app and restarts it. Claude, ChatGPT and other MCP apps can now be connected at the same time.
+
+### One Umami setup for all projects
+
+Set up Umami once on the Connections page and every project is measured from its next export. Switch off the projects you want to leave out. A project with its own Analytics setup keeps it.
+
+### Fixes
+
+- Text that an imported tour stored as a picture now shows instead of an empty box
+- Imported tours keep their Tiny Planet opening
+- Publish to Google Street View moved into the Export panel
+
 ## 0.4.20
 
 ### Brand
