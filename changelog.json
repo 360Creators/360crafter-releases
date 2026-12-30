@@ -2,6 +2,87 @@
   "markdown": "https://360creators.github.io/360crafter-releases/changelog.md",
   "versions": [
     {
+      "version": "0.4.23",
+      "date": "2026-12-30",
+      "cards": [
+        {
+          "id": "0.4.23/connect-a-3d-model-to-your-cms",
+          "title": "Connect a 3D model to your CMS",
+          "badge": "New",
+          "kind": "feature",
+          "body": "Turn numbered objects into CMS records, or match them to a table you already have by their number.\n\n- Add or import, then 3D objects\n- Pick a color under CMS Fields in the color picker, so each object follows its own record\n- Use a record in an action, such as \\[object.url\\] to open each object's own page\n- The names in your model decide what is linked, so keep them the same between exports",
+          "images": []
+        },
+        {
+          "id": "0.4.23/style-and-link-objects-in-3d-models",
+          "title": "Style and link objects in 3D models",
+          "badge": "New",
+          "kind": "feature",
+          "body": "Select a part of a 3D model and give it its own design and actions, just like a hotspot.\n\n- Color, opacity, hover and shadows, on one object or many at once\n- Presets shared by all the objects that use them\n- Actions on click, double click and hover, in an object or in a preset\n- Command or Ctrl click and Shift click to select several, in the Object Menu or the 3D view\n- Cmd+Z takes design changes back",
+          "images": []
+        },
+        {
+          "id": "0.4.23/replace-a-3d-model",
+          "title": "Replace a 3D model",
+          "badge": "New",
+          "kind": "feature",
+          "body": "Right-click a 3D scene and choose Replace to load an updated model.\n\n- See which objects would lose their settings or CMS links before anything changes\n- Hotspots and the start view stay in place when the model's size changes\n- Both models are kept in Version History\n- Triangle, mesh and material counts are shown when you replace a model, with a warning after importing a heavy one",
+          "images": []
+        },
+        {
+          "id": "0.4.23/find-your-way-in-large-3d-models",
+          "title": "Find your way in large 3D models",
+          "badge": "Improved",
+          "kind": "feature",
+          "body": "- The Object Menu opens quickly, also with thousands of parts\n- Cmd+F searches objects, and Enter selects every match\n- Arrow keys move through the tree and open or close groups\n- Focus Camera frames the object from above",
+          "images": []
+        },
+        {
+          "id": "0.4.23/fixes",
+          "title": "Fixes",
+          "badge": "Fixed",
+          "kind": "fixes",
+          "body": "- Objects no longer flash a highlight while you look around a model\n- Hotspots on 3D models stay visible until the model covers their whole label\n- Clicking a hotspot in the Hotspot Tree no longer moves the camera under the model\n- Moving or resizing a hotspot on a 3D model can be undone\n- You can paste into the cells of your own CMS tables, into many rows at once",
+          "images": []
+        }
+      ]
+    },
+    {
+      "version": "0.4.22",
+      "date": null,
+      "cards": [
+        {
+          "id": "0.4.22/brand-is-now-part-of-variables",
+          "title": "Brand is now part of Variables",
+          "badge": "Improved",
+          "kind": "feature",
+          "body": "Your logo, colors, contact details and the other values you set once for a craftspace are now on one Variables page, for a craftspace and for each project.\n\n- Grouped as Colors, Images, Text, Links, Icons and Numbers\n- Add your own texts, links and images, with suggestions such as Tagline, Opening hours, Watermark or Secondary\n- A Favicon next to the Logo becomes the craftspace icon and the default favicon of your exported tours\n- Pick the icon library (Lucide or Remix Icon) for a craftspace, or for one project\n- In a project, All, Project and Craftspace show where each value comes from, and × goes back to the craftspace's value\n- The Brand page and the Brand section in Project settings are gone",
+          "images": [
+            {
+              "url": "https://360creators.github.io/360crafter-releases/assets/v0.4.22/image.png",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "id": "0.4.22/one-list-for-variables-in-text",
+          "title": "One list for variables in text",
+          "badge": "Improved",
+          "kind": "feature",
+          "body": "Typing \\[ now offers var for everything on the Variables page, including your company name, website, email, phone, social links and logo.\n\n- Each variable shows its name and value on one line, grouped like the Variables page, with a swatch for colors\n- Type any part of a name to find it, such as \\[comp for Company name\n- In text, Text and Links come first and fonts are left out\n- \\[brand.name\\] and the other brand tokens are now \\[var.company\\_name\\], \\[var.website\\] and so on. Text that still uses a brand token shows it as written, so replace it, or add the template again from the Library",
+          "images": []
+        },
+        {
+          "id": "0.4.22/fixes",
+          "title": "Fixes",
+          "badge": "Fixed",
+          "kind": "fixes",
+          "body": "- The circle number is no longer built in. Add it from New number when you need it; shapes that already use it stay round\n- New color, New icon and New number are now small buttons like New link",
+          "images": []
+        }
+      ]
+    },
+    {
       "version": "0.4.21",
       "date": "2026-12-29",
       "cards": [

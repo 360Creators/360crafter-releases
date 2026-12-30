@@ -1,5 +1,79 @@
 # Changelog
 
+## 0.4.23
+
+### Connect a 3D model to your CMS
+
+Turn numbered objects into CMS records, or match them to a table you already have by their number.
+
+- Add or import, then 3D objects
+- Pick a color under CMS Fields in the color picker, so each object follows its own record
+- Use a record in an action, such as \[object.url\] to open each object's own page
+- The names in your model decide what is linked, so keep them the same between exports
+
+### Style and link objects in 3D models
+
+Select a part of a 3D model and give it its own design and actions, just like a hotspot.
+
+- Color, opacity, hover and shadows, on one object or many at once
+- Presets shared by all the objects that use them
+- Actions on click, double click and hover, in an object or in a preset
+- Command or Ctrl click and Shift click to select several, in the Object Menu or the 3D view
+- Cmd+Z takes design changes back
+
+### Replace a 3D model
+
+Right-click a 3D scene and choose Replace to load an updated model.
+
+- See which objects would lose their settings or CMS links before anything changes
+- Hotspots and the start view stay in place when the model's size changes
+- Both models are kept in Version History
+- Triangle, mesh and material counts are shown when you replace a model, with a warning after importing a heavy one
+
+### Find your way in large 3D models (improved)
+
+- The Object Menu opens quickly, also with thousands of parts
+- Cmd+F searches objects, and Enter selects every match
+- Arrow keys move through the tree and open or close groups
+- Focus Camera frames the object from above
+
+### Fixes
+
+- Objects no longer flash a highlight while you look around a model
+- Hotspots on 3D models stay visible until the model covers their whole label
+- Clicking a hotspot in the Hotspot Tree no longer moves the camera under the model
+- Moving or resizing a hotspot on a 3D model can be undone
+- You can paste into the cells of your own CMS tables, into many rows at once
+
+## 0.4.22
+
+### Brand is now part of Variables (improved)
+
+![](https://360creators.github.io/360crafter-releases/assets/v0.4.22/image.png)
+
+Your logo, colors, contact details and the other values you set once for a craftspace are now on one Variables page, for a craftspace and for each project.
+
+- Grouped as Colors, Images, Text, Links, Icons and Numbers
+- Add your own texts, links and images, with suggestions such as Tagline, Opening hours, Watermark or Secondary
+- A Favicon next to the Logo becomes the craftspace icon and the default favicon of your exported tours
+- Pick the icon library (Lucide or Remix Icon) for a craftspace, or for one project
+- In a project, All, Project and Craftspace show where each value comes from, and × goes back to the craftspace's value
+- The Brand page and the Brand section in Project settings are gone
+
+### One list for variables in text (improved)
+
+Typing \[ now offers var for everything on the Variables page, including your company name, website, email, phone, social links and logo.
+
+- Each variable shows its name and value on one line, grouped like the Variables page, with a swatch for colors
+- Type any part of a name to find it, such as \[comp for Company name
+- In text, Text and Links come first and fonts are left out
+- \[brand.name\] and the other brand tokens are now \[var.company\_name\], \[var.website\] and so on. Text that still uses a brand token shows it as written, so replace it, or add the template again from the Library
+
+### Fixes
+
+- The circle number is no longer built in. Add it from New number when you need it; shapes that already use it stay round
+- New color, New icon and New number are now small buttons like New link
+
 ## 0.4.21
 
 ### Connections (improved)
