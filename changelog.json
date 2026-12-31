@@ -2,6 +2,28 @@
   "markdown": "https://360creators.github.io/360crafter-releases/changelog.md",
   "versions": [
     {
+      "version": "0.4.24",
+      "date": "2026-12-31",
+      "cards": [
+        {
+          "id": "0.4.24/360crafter-in-your-language",
+          "title": "360Crafter in your language",
+          "badge": "New",
+          "kind": "feature",
+          "body": "The app is now available in Dutch, German, Spanish, French, Italian, Brazilian Portuguese and Polish.\n\n- Choose your language in User preferences, or on the first screens after installing\n- English stays the default, whatever language your computer uses\n- New presets, links and library components get a name in your language, and what you already made keeps its name\n- Your tours keep their own languages\n- These release notes are translated too",
+          "images": []
+        },
+        {
+          "id": "0.4.24/fixes",
+          "title": "Fixes",
+          "badge": "Fixed",
+          "kind": "fixes",
+          "body": "- The Import menu in the CMS is easier to read",
+          "images": []
+        }
+      ]
+    },
+    {
       "version": "0.4.23",
       "date": "2026-12-30",
       "cards": [

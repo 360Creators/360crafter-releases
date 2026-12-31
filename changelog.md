@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.4.24
+
+### 360Crafter in your language
+
+The app is now available in Dutch, German, Spanish, French, Italian, Brazilian Portuguese and Polish.
+
+- Choose your language in User preferences, or on the first screens after installing
+- English stays the default, whatever language your computer uses
+- New presets, links and library components get a name in your language, and what you already made keeps its name
+- Your tours keep their own languages
+- These release notes are translated too
+
+### Fixes
+
+- The Import menu in the CMS is easier to read
+
 ## 0.4.23
 
 ### Connect a 3D model to your CMS
