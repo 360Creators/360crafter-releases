@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.25
+
+### 360Crafter in Greek
+
+The app is now available in Greek too. Choose Ελληνικά under App language in User preferences.
+
 ## 0.4.24
 
 ### 360Crafter in your language

@@ -2,6 +2,20 @@
   "markdown": "https://360creators.github.io/360crafter-releases/changelog.md",
   "versions": [
     {
+      "version": "0.4.25",
+      "date": "2027-01-01",
+      "cards": [
+        {
+          "id": "0.4.25/360crafter-in-greek",
+          "title": "360Crafter in Greek",
+          "badge": "New",
+          "kind": "feature",
+          "body": "The app is now available in Greek too. Choose Ελληνικά under App language in User preferences.",
+          "images": []
+        }
+      ]
+    },
+    {
       "version": "0.4.24",
       "date": "2026-12-31",
       "cards": [
